@@ -1,0 +1,77 @@
+# Dynatrace DQL documentation page set.
+# Generated from https://docs.dynatrace.com/docs/sitemap.xml (all 34 pages under
+# /docs/platform/grail/dynatrace-query-language) plus 8 adjacent pages that carry
+# the Grail data model, field names, and per-datatype query cookbooks.
+#
+# Order here is the logical reading order used by build.py, not sitemap order.
+# Lines starting with # and blank lines are ignored.
+
+# --- Orientation: Grail storage model -----------------------------------------
+https://docs.dynatrace.com/docs/platform/grail/dynatrace-grail
+https://docs.dynatrace.com/docs/platform/grail/dynatrace-query-language
+https://docs.dynatrace.com/docs/platform/grail/dynatrace-query-language/dql-guide
+
+# --- Language fundamentals ----------------------------------------------------
+https://docs.dynatrace.com/docs/platform/grail/dynatrace-query-language/dql-reference
+https://docs.dynatrace.com/docs/platform/grail/dynatrace-query-language/data-types
+https://docs.dynatrace.com/docs/platform/grail/dynatrace-query-language/operators
+
+# --- Commands -----------------------------------------------------------------
+https://docs.dynatrace.com/docs/platform/grail/dynatrace-query-language/commands
+https://docs.dynatrace.com/docs/platform/grail/dynatrace-query-language/commands/data-source-commands
+https://docs.dynatrace.com/docs/platform/grail/dynatrace-query-language/commands/metric-commands
+https://docs.dynatrace.com/docs/platform/grail/dynatrace-query-language/commands/filtering-commands
+https://docs.dynatrace.com/docs/platform/grail/dynatrace-query-language/commands/selection-and-modification-commands
+https://docs.dynatrace.com/docs/platform/grail/dynatrace-query-language/commands/extraction-and-parsing-commands
+https://docs.dynatrace.com/docs/platform/grail/dynatrace-query-language/commands/ordering-commands
+https://docs.dynatrace.com/docs/platform/grail/dynatrace-query-language/commands/structuring-commands
+https://docs.dynatrace.com/docs/platform/grail/dynatrace-query-language/commands/aggregation-commands
+https://docs.dynatrace.com/docs/platform/grail/dynatrace-query-language/commands/correlation-and-join-commands
+https://docs.dynatrace.com/docs/platform/grail/dynatrace-query-language/commands/smartscape-commands
+
+# --- Functions ----------------------------------------------------------------
+https://docs.dynatrace.com/docs/platform/grail/dynatrace-query-language/functions
+https://docs.dynatrace.com/docs/platform/grail/dynatrace-query-language/functions/aggregation-functions
+https://docs.dynatrace.com/docs/platform/grail/dynatrace-query-language/functions/general-functions
+https://docs.dynatrace.com/docs/platform/grail/dynatrace-query-language/functions/conditional-functions
+https://docs.dynatrace.com/docs/platform/grail/dynatrace-query-language/functions/boolean-functions
+https://docs.dynatrace.com/docs/platform/grail/dynatrace-query-language/functions/string-functions
+https://docs.dynatrace.com/docs/platform/grail/dynatrace-query-language/functions/mathematical-functions
+https://docs.dynatrace.com/docs/platform/grail/dynatrace-query-language/functions/time-functions
+https://docs.dynatrace.com/docs/platform/grail/dynatrace-query-language/functions/conversion-and-casting-functions
+https://docs.dynatrace.com/docs/platform/grail/dynatrace-query-language/functions/array-functions
+https://docs.dynatrace.com/docs/platform/grail/dynatrace-query-language/functions/join-functions
+https://docs.dynatrace.com/docs/platform/grail/dynatrace-query-language/functions/hash-functions
+https://docs.dynatrace.com/docs/platform/grail/dynatrace-query-language/functions/bitwise-functions
+https://docs.dynatrace.com/docs/platform/grail/dynatrace-query-language/functions/network-functions
+https://docs.dynatrace.com/docs/platform/grail/dynatrace-query-language/functions/vector-distance-functions
+
+# --- Practice and performance -------------------------------------------------
+https://docs.dynatrace.com/docs/platform/grail/dynatrace-query-language/dql-best-practices
+https://docs.dynatrace.com/docs/platform/grail/dynatrace-query-language/dql-use-cases
+https://docs.dynatrace.com/docs/platform/grail/lookup-data
+
+# --- Cookbooks by data type ---------------------------------------------------
+https://docs.dynatrace.com/docs/analyze-explore-automate/logs/logs-on-grail-examples
+https://docs.dynatrace.com/docs/analyze-explore-automate/metrics/dql-examples
+https://docs.dynatrace.com/docs/dynatrace-intelligence/use-cases/dynatrace-intelligence-dql-examples
+https://docs.dynatrace.com/docs/observe/business-observability/bo-analysis
+https://docs.dynatrace.com/docs/secure/threat-observability/dql-examples
+
+# --- Field reference ----------------------------------------------------------
+# The dictionary landing page is only an overview; the field names themselves
+# live in the global reference and the per-domain data models. The changelog,
+# versions and tag pages are deliberately excluded as noise.
+https://docs.dynatrace.com/docs/platform/semantic-dictionary
+https://docs.dynatrace.com/docs/semantic-dictionary/fields
+https://docs.dynatrace.com/docs/semantic-dictionary/model/log
+https://docs.dynatrace.com/docs/semantic-dictionary/model/trace
+https://docs.dynatrace.com/docs/semantic-dictionary/model/davis
+https://docs.dynatrace.com/docs/semantic-dictionary/model/dt-entities
+https://docs.dynatrace.com/docs/semantic-dictionary/model/security-events
+https://docs.dynatrace.com/docs/semantic-dictionary/model/business-analytics
+https://docs.dynatrace.com/docs/semantic-dictionary/model/rum
+https://docs.dynatrace.com/docs/semantic-dictionary/model/smartscape
+
+# --- Migration ----------------------------------------------------------------
+https://docs.dynatrace.com/docs/platform/grail/dynatrace-query-language/dql-comparison
